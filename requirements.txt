@@ -1,0 +1,5 @@
+# Python 3.11 / 3.12
+numpy==2.2.6
+scipy==1.15.3
+Pillow==11.3.0
+tzdata>=2025.1

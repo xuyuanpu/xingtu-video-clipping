@@ -1,0 +1,624 @@
+{
+  "note": "结构和口播对齐示例。测试性短句与时长，不作为当期历法或待发布文稿。",
+  "cases": [
+    {
+      "id": "single",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "双鱼座的三月运势"
+        },
+        {
+          "s": 2.06,
+          "e": 3.94,
+          "t": "本月重点是"
+        },
+        {
+          "s": 4.06,
+          "e": 5.94,
+          "t": "留足休息时间"
+        },
+        {
+          "s": 6.06,
+          "e": 7.94,
+          "t": "新月之后再做安排"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "monthly",
+        "zodiac": "双鱼座",
+        "frames": 240,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "front",
+            "cues": [
+              1,
+              3
+            ],
+            "source": "双鱼座的三月运势",
+            "title": "双鱼座",
+            "deck": "3月运势",
+            "mode": "实拍",
+            "beats": [
+              2,
+              3
+            ],
+            "focus": [
+              [
+                "留足",
+                "休息时间"
+              ]
+            ]
+          },
+          {
+            "id": "s2",
+            "recipe": "host",
+            "cues": [
+              4,
+              4
+            ],
+            "source": "新月之后再做安排",
+            "title": "再做安排",
+            "deck": "新月后",
+            "mode": "实拍",
+            "beats": [],
+            "motif": "moon",
+            "phase": "new"
+          }
+        ]
+      }
+    },
+    {
+      "id": "window",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "射手座新月许愿"
+        },
+        {
+          "s": 2.06,
+          "e": 3.94,
+          "t": "这次有48小时"
+        },
+        {
+          "s": 4.06,
+          "e": 5.94,
+          "t": "12月9日上午8点52分"
+        },
+        {
+          "s": 6.06,
+          "e": 7.94,
+          "t": "到12月11日上午8点52分"
+        },
+        {
+          "s": 8.06,
+          "e": 9.94,
+          "t": "写下3到5个愿望"
+        },
+        {
+          "s": 10.06,
+          "e": 11.94,
+          "t": "随身携带或放在枕下"
+        },
+        {
+          "s": 12.06,
+          "e": 13.94,
+          "t": "先看上升星座"
+        },
+        {
+          "s": 14.06,
+          "e": 15.94,
+          "t": "再看太阳星座"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "new-moon",
+        "year": 2026,
+        "event": {
+          "planet": "月亮",
+          "phase": "new",
+          "event_sign": "射手座"
+        },
+        "frames": 480,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              1
+            ],
+            "source": "射手座新月许愿",
+            "title": "新月许愿",
+            "deck": "射手座",
+            "mode": "实拍",
+            "beats": [
+              1
+            ],
+            "event": "new-moon",
+            "planet": "月亮",
+            "event_sign": "射手座",
+            "phase": "new"
+          },
+          {
+            "id": "s2",
+            "recipe": "moon-window",
+            "cues": [
+              2,
+              4
+            ],
+            "source": "这次有48小时",
+            "title": "许愿时间",
+            "deck": "射手座新月",
+            "mode": "天象",
+            "beats": [
+              3,
+              4
+            ],
+            "phase": "new",
+            "evidence": [
+              1,
+              4
+            ],
+            "dates": [
+              [
+                "12月9日",
+                "08:52"
+              ],
+              [
+                "12月11日",
+                "08:52"
+              ]
+            ],
+            "duration_label": "48小时",
+            "before": "暗面月亮",
+            "action": "沿口播标明起止",
+            "after": "保留两端",
+            "silent": "什么时候截止"
+          },
+          {
+            "id": "s3",
+            "recipe": "wish-steps",
+            "cues": [
+              5,
+              6
+            ],
+            "source": "写下3到5个愿望",
+            "title": "怎么许愿",
+            "deck": "射手座新月",
+            "mode": "演示",
+            "beats": [
+              5,
+              6
+            ],
+            "steps": [
+              "写下3到5个愿望",
+              "随身带或放在枕下"
+            ],
+            "step_quotes": [
+              "写下3到5个愿望",
+              "随身携带或放在枕下"
+            ],
+            "before": "一页空白",
+            "action": "按顺序写下",
+            "after": "保留两个选择",
+            "silent": "第二步有哪些选项"
+          },
+          {
+            "id": "s4",
+            "recipe": "reference-order",
+            "cues": [
+              7,
+              8
+            ],
+            "source": "先看上升星座",
+            "title": "看哪个星座",
+            "deck": "先后顺序",
+            "mode": "实拍",
+            "beats": [
+              7,
+              8
+            ],
+            "labels": [
+              "上升星座",
+              "太阳星座"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "full",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "巨蟹座满月清理"
+        },
+        {
+          "s": 2.06,
+          "e": 3.94,
+          "t": "书桌上放着很多讲义"
+        },
+        {
+          "s": 4.06,
+          "e": 5.94,
+          "t": "考完的就清出去"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "full-moon",
+        "event": {
+          "planet": "月亮",
+          "phase": "full",
+          "event_sign": "巨蟹座"
+        },
+        "frames": 180,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              1
+            ],
+            "source": "巨蟹座满月清理",
+            "title": "满月清理",
+            "deck": "巨蟹座",
+            "mode": "实拍",
+            "beats": [
+              1
+            ],
+            "event": "full-moon",
+            "planet": "月亮",
+            "event_sign": "巨蟹座",
+            "phase": "full"
+          },
+          {
+            "id": "s2",
+            "recipe": "clear-space",
+            "cues": [
+              2,
+              3
+            ],
+            "source": "书桌上放着很多讲义",
+            "title": "书桌上留什么",
+            "deck": "满月清理",
+            "mode": "演示",
+            "beats": [
+              3
+            ],
+            "labels": [
+              "讲义摊在桌上",
+              "收走用完的讲义"
+            ],
+            "before": "桌上散着讲义",
+            "action": "只收走考完的讲义",
+            "after": "留下书和笔",
+            "silent": "桌上还剩什么"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ingress",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "这次的主题是"
+        },
+        {
+          "s": 2.06,
+          "e": 3.94,
+          "t": "水星进入摩羯座"
+        },
+        {
+          "s": 4.06,
+          "e": 5.94,
+          "t": "请翻到这一页"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "ingress",
+        "event": {
+          "planet": "水星",
+          "event_sign": "摩羯座"
+        },
+        "frames": 180,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              2
+            ],
+            "source": "这次的主题是",
+            "title": "水星进入摩羯座",
+            "deck": "本期星象",
+            "mode": "实拍",
+            "beats": [
+              2
+            ],
+            "event": "ingress",
+            "planet": "水星",
+            "event_sign": "摩羯座"
+          },
+          {
+            "id": "s2",
+            "recipe": "source",
+            "cues": [
+              3,
+              3
+            ],
+            "source": "请翻到这一页",
+            "title": "原书",
+            "deck": "实拍",
+            "mode": "实拍",
+            "beats": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "retrograde",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "这次的主题是"
+        },
+        {
+          "s": 2.06,
+          "e": 3.94,
+          "t": "木星在狮子座开始逆行"
+        },
+        {
+          "s": 4.06,
+          "e": 5.94,
+          "t": "请翻到这一页"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "retrograde",
+        "event": {
+          "planet": "木星",
+          "event_sign": "狮子座"
+        },
+        "frames": 180,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              2
+            ],
+            "source": "这次的主题是",
+            "title": "木星在狮子座开始逆行",
+            "deck": "本期星象",
+            "mode": "实拍",
+            "beats": [
+              2
+            ],
+            "event": "retrograde",
+            "planet": "木星",
+            "event_sign": "狮子座",
+            "break_at": 6
+          },
+          {
+            "id": "s2",
+            "recipe": "source",
+            "cues": [
+              3,
+              3
+            ],
+            "source": "请翻到这一页",
+            "title": "原书",
+            "deck": "实拍",
+            "mode": "实拍",
+            "beats": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-signs",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "这次的主题是"
+        },
+        {
+          "s": 2.06,
+          "e": 3.94,
+          "t": "土星在白羊座恢复顺行"
+        },
+        {
+          "s": 4.06,
+          "e": 5.94,
+          "t": "接着看金牛座"
+        },
+        {
+          "s": 6.06,
+          "e": 7.94,
+          "t": "给独处留点时间"
+        },
+        {
+          "s": 8.06,
+          "e": 9.94,
+          "t": "然后是双子座"
+        },
+        {
+          "s": 10.06,
+          "e": 11.94,
+          "t": "和团队对好进度"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "direct",
+        "event": {
+          "planet": "土星",
+          "event_sign": "白羊座"
+        },
+        "signs": [
+          "金牛座",
+          "双子座"
+        ],
+        "sections": [
+          {
+            "sign": "金牛座",
+            "cue": 3
+          },
+          {
+            "sign": "双子座",
+            "cue": 5
+          }
+        ],
+        "frames": 360,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              2
+            ],
+            "source": "这次的主题是",
+            "title": "土星在白羊座恢复顺行",
+            "deck": "本期星象",
+            "mode": "实拍",
+            "beats": [
+              2
+            ],
+            "event": "direct",
+            "planet": "土星",
+            "event_sign": "白羊座",
+            "break_at": 6
+          },
+          {
+            "id": "s2",
+            "recipe": "sign-title",
+            "cues": [
+              3,
+              4
+            ],
+            "source": "接着看金牛座",
+            "title": "独处时间",
+            "deck": "金牛座 · 土星顺行",
+            "mode": "实拍",
+            "beats": [
+              3
+            ],
+            "sign": "金牛座"
+          },
+          {
+            "id": "s3",
+            "recipe": "sign-title",
+            "cues": [
+              5,
+              6
+            ],
+            "source": "然后是双子座",
+            "title": "对好进度",
+            "deck": "双子座 · 土星顺行",
+            "mode": "实拍",
+            "beats": [
+              5
+            ],
+            "sign": "双子座"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aspect",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "太阳与水星合相"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "aspect",
+        "event": {
+          "planet": "太阳",
+          "other_planet": "水星"
+        },
+        "frames": 60,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              1
+            ],
+            "source": "太阳与水星合相",
+            "title": "太阳与水星合相",
+            "deck": "本期星象",
+            "mode": "实拍",
+            "beats": [
+              1
+            ],
+            "event": "aspect",
+            "planet": "太阳",
+            "other_planet": "水星"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eclipse",
+      "cues": [
+        {
+          "s": 0.06,
+          "e": 1.94,
+          "t": "这次的日食"
+        }
+      ],
+      "board": {
+        "schema": "xingtu-story/2",
+        "kind": "eclipse",
+        "event": {
+          "planet": "太阳",
+          "other_planet": "月亮"
+        },
+        "frames": 60,
+        "scenes": [
+          {
+            "id": "s1",
+            "recipe": "event-title",
+            "cues": [
+              1,
+              1
+            ],
+            "source": "这次的日食",
+            "title": "这次的日食",
+            "deck": "本期星象",
+            "mode": "实拍",
+            "beats": [
+              1
+            ],
+            "event": "eclipse",
+            "planet": "太阳",
+            "other_planet": "月亮"
+          }
+        ]
+      }
+    }
+  ]
+}

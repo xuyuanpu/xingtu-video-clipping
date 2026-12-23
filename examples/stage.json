@@ -1,0 +1,8 @@
+{
+  "title": "白羊座交友篇",
+  "face": {"x":552, "y":834, "d":652},
+  "presenter": "",
+  "sections": [
+    {"start": 5.85, "outro": 11.4, "end": 13.5, "label":"白羊", "title":"朋友牵线", "art":"../assets/aries.png", "summary":"常联系", "do":"留住老朋友", "avoid":""}
+  ]
+}

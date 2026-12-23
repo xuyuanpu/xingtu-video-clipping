@@ -1,0 +1,10 @@
+{
+  "target": 345,
+  "tolerance": 10,
+  "min_speed": 1.0,
+  "max_speed": 1.2,
+  "window": 10,
+  "local_limit": 405,
+  "min_seconds": 12,
+  "readings": {}
+}

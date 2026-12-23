@@ -1,1 +1,13 @@
 .DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+node_modules/
+.env*
+*.log
+*.mp4
+*.mov
+*.wav
+*.m4a
+models/
+workspace/

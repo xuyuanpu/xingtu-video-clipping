@@ -1,0 +1,164 @@
+{
+  "schema": "xingtu-story/2",
+  "unit": "DEMO",
+  "series": "星象秘境",
+  "edition": "交友篇",
+  "name": "白羊座",
+  "credit": "",
+  "frames": 405,
+  "headroom": 508,
+  "portrait": [
+    226,
+    508,
+    652
+  ],
+  "hero": "aries.png",
+  "cast": "portraits.png",
+  "art": "stories.png",
+  "paths": {
+    "original": "input.mp4",
+    "source_record": "source_manifest.json",
+    "source_asr": "transcripts/source_word_level.json",
+    "edl": "edl.json",
+    "freeze": "verify/edl-freeze.json",
+    "pace": "pace.json",
+    "master": "paced/build/DEMO_clean.mp4",
+    "clean": "paced/verify/clean_render.json",
+    "whisper": "paced/transcripts/final_clean_word_level.json",
+    "paraformer": "paced/transcripts/final_clean_paraformer.json",
+    "whisper_stage": "paced/verify/clean_whisper_asr_stage.json",
+    "paraformer_stage": "paced/verify/clean_paraformer_asr_stage.json",
+    "cues": "cues.json",
+    "srt": "DEMO.srt",
+    "ledger": "paced/verify/corrections.json"
+  },
+  "chapters": [
+    {
+      "cue": 1,
+      "name": "交友",
+      "score": "dawn"
+    }
+  ],
+  "sound": {
+    "mode": "score",
+    "below_voice_db": 15.6
+  },
+  "covers": [
+    {
+      "frame": 21,
+      "title": [
+        "白羊座",
+        "交友篇"
+      ],
+      "sub": "认识新朋友，留住老朋友",
+      "evidence": [
+        1,
+        4
+      ]
+    },
+    {
+      "frame": 103,
+      "title": [
+        "交了新朋友",
+        "老友别疏远"
+      ],
+      "sub": "白羊座 · 交友篇",
+      "evidence": [
+        3,
+        9
+      ]
+    },
+    {
+      "frame": 367,
+      "title": [
+        "新朋友",
+        "怎么认识？"
+      ],
+      "sub": "白羊座 · 交友篇",
+      "evidence": [
+        5,
+        8
+      ],
+      "panel": "cast"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "intro",
+      "recipe": "front",
+      "mode": "实拍",
+      "cues": [
+        1,
+        4
+      ],
+      "source": "认识新朋友留住老朋友",
+      "title": "白羊座",
+      "deck": "交友篇",
+      "focus": [
+        [
+          "认识",
+          "新朋友"
+        ],
+        [
+          "留住",
+          "老朋友"
+        ]
+      ],
+      "beats": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "friends",
+      "recipe": "introduce",
+      "mode": "演示",
+      "cues": [
+        5,
+        8
+      ],
+      "source": "朋友把你介绍给同事",
+      "title": "朋友牵线，圈子变大",
+      "deck": "一次介绍",
+      "intent": "expand",
+      "actors": [
+        "你",
+        "原来的朋友",
+        "新认识的同事"
+      ],
+      "transfer": "introduces",
+      "before": "两位朋友正在交谈",
+      "action": "朋友递来同事的名片，同事加入后又介绍朋友",
+      "after": "原来的两人和三名新朋友聊了起来",
+      "silent": "谁牵线？之前和之后各有几个人？",
+      "labels": [
+        "你",
+        "老朋友",
+        "新朋友"
+      ],
+      "beats": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "end",
+      "recipe": "host",
+      "mode": "实拍",
+      "cues": [
+        9,
+        9
+      ],
+      "source": "别忘了常联系",
+      "title": "常联系",
+      "deck": "留住老朋友",
+      "motif": "book",
+      "variant": "action",
+      "beats": []
+    }
+  ],
+  "kind": "monthly",
+  "zodiac": "白羊座"
+}

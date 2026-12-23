@@ -1,0 +1,10 @@
+{
+  "name": "xingtu-video-clipping",
+  "private": true,
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "@expo-google-fonts/noto-sans-sc": "0.4.4",
+    "@expo-google-fonts/noto-serif-sc": "0.4.4",
+    "@napi-rs/canvas": "0.1.96"
+  }
+}

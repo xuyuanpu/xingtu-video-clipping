@@ -6,20 +6,20 @@
 
 可以直接把下面这段话发给新电脑上的 Codex。
 
-> 请从我的 GitHub 私库 xuyuanpu/xingtu-video-clipping 安装整套同名 Skill。保留已有同名目录的本地改动。读 README.md，检查系统依赖，执行 scripts/setup.py 完整安装并运行 --check。缺少系统工具时说明缺项。确认四组模型、字体和行为测试通过，再告诉我如何在新会话调用。不要上传我的素材。
+> 请从 https://github.com/xuyuanpu/xingtu-video-clipping 安装完整的 xingtu-video-clipping Skill。保留已有同名目录的本地改动。读 README.md，检查系统依赖，执行 scripts/setup.py 完整安装并运行 --check。缺少系统工具时说明缺项。确认四组模型、字体和行为测试通过，再告诉我如何在新会话调用。不要上传我的素材。
 
-**需要本机已有私库读取权限。** 在终端使用已登录的 GitHub CLI 或已配置的 Git SSH。运行需要 Node.js 20+ 与 npm、带 ffprobe、libx264、AAC 和 qtrle 的 FFmpeg，以及 Python 3.11 或 3.12。已有 Python 3.9+ 和 uv 时，安装脚本能用 uv 单独创建 Python 3.11 环境。macOS 可用 Homebrew 安装缺少的工具，如 `brew install python@3.11 node ffmpeg`。
+**无需登录 GitHub。** 可以用 Git 通过 HTTPS 克隆，或在仓库页面选择 Code → Download ZIP，解压后将仓库根目录改名为 xingtu-video-clipping 并放入技能目录。运行需要 Node.js 20+ 与 npm、带 ffprobe、libx264、AAC 和 qtrle 的 FFmpeg，以及 Python 3.11 或 3.12。已有 Python 3.9+ 和 uv 时，安装脚本能用 uv 单独创建 Python 3.11 环境。macOS 可用 Homebrew 安装缺少的工具，如 `brew install python@3.11 node ffmpeg`。
 
 macOS / Linux 终端可直接执行以下命令。使用其他技能根目录时相应调整 `SK`。如果当前电脑已安装，请先用 `git status --short` 确认改动，干净的 Git 副本可在目录内用 `git pull --ff-only` 更新后再次运行安装脚本。
 
 ```sh
 SK="${CODEX_HOME:-$HOME/.codex}/skills/xingtu-video-clipping"
 mkdir -p "$(dirname "$SK")"
-gh repo clone xuyuanpu/xingtu-video-clipping "$SK" &&
+git clone https://github.com/xuyuanpu/xingtu-video-clipping.git "$SK" &&
   cd "$SK" && python3.11 -B scripts/setup.py
 ```
 
-- 已配置 SSH 时可把克隆命令换为 `git clone git@github.com:xuyuanpu/xingtu-video-clipping.git "$SK"`。Python 3.12 用户把命令中的 `python3.11` 换成 `python3.12`。已有 uv 时可用 `uv run --no-project --python 3.11 scripts/setup.py`。
+- 使用 ZIP 时，进入解压后的技能目录执行 `python3.11 -B scripts/setup.py`。Python 3.12 用户把命令中的 `python3.11` 换成 `python3.12`。已有 uv 时可用 `uv run --no-project --python 3.11 scripts/setup.py`。
 - Windows 可先用 WSL 的 Linux 环境并在同一环境里运行 Codex 和工具。原生 Windows 可尝试 PowerShell 在仓库中运行 `py -3.11 -X utf8 scripts/setup.py`，后续 Python 用 `.venv\Scripts\python.exe -X utf8`。只在 Apple Silicon Mac 做过端到端验证，其他平台需现场检查。
 - 完整安装只在技能目录创建专用 `.venv`、安装锁定的 npm 模块、校验或下载四组权重，然后检查环境。模型合计约 2.7 GB，另需依赖和视频工作空间。首次需要访问 PyPI、npm、Hugging Face 和 ModelScope。没有上传媒体的步骤。星空舞台另在当期工作区安装 Remotion 和浏览器，详见[制作步骤](references/portable.md)。
 - `python3 -B scripts/setup.py --check` 只检查。加 `--core` 仅检查基础绘图、字幕和媒体工具。单独执行 `python3.11 -B scripts/setup.py --core` 可暂不装语音识别，不能当作完整安装。安装中断可重跑。不要复制别台机器的 .venv 或 node_modules。
